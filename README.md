@@ -4,6 +4,30 @@
 
 </p>
 
+<p align="center">
+  <b>마지막으로 연결이 끊긴 그곳을 기억하는 주변기기 분실 방지 앱</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/version-2.0.3-4C8BF5?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Android-8.0%2B%20(API%2026)-3DDC84?style=for-the-badge&logo=android&logoColor=white">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white">
+  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white">
+  <img src="https://img.shields.io/badge/Material_3-757575?style=flat-square&logo=materialdesign&logoColor=white">
+  <img src="https://img.shields.io/badge/Room-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white">
+  <img src="https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white">
+  <img src="https://img.shields.io/badge/Google_Play_Services-414141?style=flat-square&logo=googleplay&logoColor=white">
+</p>
+
+<p align="center">
+  <img src="assets/Figma01.gif" width="45%">
+  &nbsp;
+  <img src="assets/Figma02.gif" width="45%">
+</p>
+
 | No <img width="10%"> | 22212058 <img width="10%"> |
 | --- | --- |
 | Name | 장민기 |
@@ -13,7 +37,7 @@
 
 # Revision history
 
-| Revision date <img width="10%"> | Version # <img width="10%"> | Description <img width="10%"> | Anthor <img width="10%"> |
+| Revision date <img width="10%"> | Version # <img width="10%"> | Description <img width="10%"> | Author <img width="10%"> |
 | --- | --- | --- | --- |
 | 2026년 6월 10일 수요일 <img height="50"> | v1.0 | MVVM + Flow + 트랜잭션 | 장민기 |
 | 2026년 6월 10일 수요일 <img height="50"> | v1.2 | FGS · 장치매칭 · POWER 분리 | 장민기 |
@@ -302,5 +326,19 @@ cp keystore.properties.example keystore.properties
 
 ## 10. 참고 문서
 
-- Analysis Document — Use Case, Domain, UI Prototype
-- Design Document — Class Diagram, Sequence, State Machine, MVVM
+- [Conceptualization Document](Conceptualization_%5B22212058_장민기%5D.md)
+- [Analysis Document](Analysis_%5B22212058_장민기%5D.md) — Use Case, Domain, UI Prototype
+- [Design Document](Design_%5B22212058_장민기%5D.md) — Class Diagram, Sequence, State Machine, MVVM
+
+<details>
+<summary><b>📐 설계 다이어그램 보기</b></summary>
+
+| Use Case | System Context |
+|:---:|:---:|
+| <img src="assets/Use%20Case.png" width="400"> | <img src="assets/System%20context.png" width="400"> |
+| **Class** | **Sequence** |
+| <img src="assets/Class.png" width="400"> | <img src="assets/Sequence.png" width="400"> |
+| **State Machine** | |
+| <img src="assets/State.png" width="400"> | |
+
+</details>
