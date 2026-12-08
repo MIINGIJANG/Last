@@ -1,13 +1,13 @@
 # LAST
 
-[![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](docs/overview.md#8-빌드-및-실행)
-[![Version](https://img.shields.io/badge/version-2.0.3-4C8BF5?style=flat-square)](docs/overview.md#revision-history)
+[![Download APK](https://img.shields.io/badge/Download-APK-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/MIINGIJANG/Last/releases/latest)
+[![Tests](https://img.shields.io/github/actions/workflow/status/MIINGIJANG/Last/test.yml?style=flat-square&label=tests)](https://github.com/MIINGIJANG/Last/actions/workflows/test.yml)
 
 LAST는 주변기기 분실을 막아주는 Android 앱이에요. 이어폰, 키보드, 충전기 같은 기기를 등록해 두면 연결 상태를 백그라운드에서 지켜보고, 연결이 끊긴 순간의 위치·시간·WiFi 정보를 자동으로 기록해요. 대시보드, 연결 기록, 마지막 위치 지도에서 기기를 어디에 두고 왔는지 바로 확인할 수 있어요.
 
 **자세한 내용은 [프로젝트 개요 문서](docs/overview.md)를 참고하세요.**
 
-<img src="assets/Figma01.gif" width="400">
+<img src="docs/assets/demo.gif" width="400">
 
 ## 시작하기
 
