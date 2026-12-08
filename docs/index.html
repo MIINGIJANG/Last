@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LAST — 주변기기 분실 방지 앱</title>
+<meta name="description" content="주변기기 연결이 끊긴 위치와 시간을 자동으로 기록하는 Android 분실 방지 앱">
+<meta property="og:title" content="LAST">
+<meta property="og:description" content="주변기기 연결이 끊긴 위치와 시간을 자동으로 기록하는 Android 분실 방지 앱">
+<meta property="og:image" content="https://raw.githubusercontent.com/MIINGIJANG/Last/main/docs/assets/preview.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
+<style>
+:root{--accent:#111827;--ink:#111;--sub:#555;--bg:#f6f7f9;--card:#fff}
+*{box-sizing:border-box;margin:0}
+body{font-family:Pretendard,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{padding:20px 0} header .wrap{display:flex;justify-content:space-between;align-items:center}
+header b{font-size:20px} header a{color:var(--sub);text-decoration:none;font-size:15px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:56px 0 72px}
+h1{font-size:64px;line-height:1.1;letter-spacing:-.02em}
+.lead{font-size:22px;color:var(--sub);margin:18px 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:14px 22px;border-radius:12px;font-weight:700;text-decoration:none;font-size:16px}
+.btn.p{background:var(--accent);color:#fff} .btn.s{background:#fff;color:var(--ink);border:1px solid #ddd}
+.demo img{width:100%;max-width:400px;border-radius:24px;box-shadow:0 20px 50px rgba(0,0,0,.15);display:block;margin:0 auto}
+h2{font-size:30px;margin-bottom:24px;letter-spacing:-.01em}
+section{padding:48px 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--card);border-radius:16px;padding:24px;border:1px solid #eee}
+.card h3{font-size:18px;margin-bottom:8px} .card p{color:var(--sub);font-size:15px}
+ol{padding-left:20px} ol li{margin:10px 0;font-size:17px}
+code{background:#eceef1;padding:2px 6px;border-radius:6px;font-size:15px}
+footer{padding:40px 0;color:#888;font-size:14px;border-top:1px solid #e5e5e5;margin-top:24px}
+footer a{color:#888}
+@media(max-width:800px){.hero{grid-template-columns:1fr}h1{font-size:46px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><b>LAST</b><a href="https://github.com/MIINGIJANG/Last">GitHub</a></div></header>
+<main class="wrap">
+<div class="hero">
+<div>
+<h1>연결이 끊긴<br>그곳을<br>기억해요</h1>
+<p class="lead">LAST는 이어폰, 키보드, 충전기 같은 주변기기의 연결이 끊긴 순간의 위치와 시간을 자동으로 기록하는 Android 앱이에요.</p>
+<div class="btns"><a class="btn p" href="https://github.com/MIINGIJANG/Last/releases/latest">APK 내려받기</a><a class="btn s" href="https://github.com/MIINGIJANG/Last">GitHub에서 보기</a></div>
+</div>
+<div class="demo"><img src="https://raw.githubusercontent.com/MIINGIJANG/Last/main/assets/Figma01.gif" alt="LAST 화면"></div>
+</div>
+<section><h2>할 수 있는 것</h2><div class="grid"><div class="card"><h3>자동 기록</h3><p>등록한 기기가 연결되거나 끊기면 위치·시간·WiFi 정보를 백그라운드에서 기록해요.</p></div><div class="card"><h3>마지막 위치 지도</h3><p>기기를 마지막으로 쓴 곳을 지도에서 바로 확인할 수 있어요.</p></div><div class="card"><h3>기기 안에만 저장</h3><p>기록은 기기 안에만 저장되고 클라우드 백업에서 제외돼요.</p></div></div></section>
+<section><h2>시작하기</h2><ol><li><a href="https://github.com/MIINGIJANG/Last/releases/latest">Releases</a>에서 APK를 내려받아 설치하세요.</li><li>위치·Bluetooth·알림 권한을 허용하세요.</li><li><b>장치 관리</b> 탭에서 기기를 등록하면 기록이 시작돼요.</li></ol></section>
+</main>
+<footer><div class="wrap">개발: 장민기 · <a href="https://github.com/MIINGIJANG/Last/blob/main/LICENSE">MIT License</a> · <a href="https://github.com/MIINGIJANG/Last/discussions">의견 남기기</a></div></footer>
+</body>
+</html>
